@@ -10,3 +10,5 @@ According to the Raspberry Pi Foundation, more than 5 million Raspberry Pis were
 
 Most Pis are made in a Sony factory in Pencoed, Wales. Some are made in China and Japan.
 
+<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Raspberry_Pi_3_B%2B_%2839906369025%29.png/800px-Raspberry_Pi_3_B%2B_%2839906369025%29.png></img>
+
